@@ -86,3 +86,10 @@ def save(df, name, out=BL):
 def atomic_parquet(df, path):
     df.to_parquet(str(path) + ".tmp", index=False)
     os.replace(str(path) + ".tmp", path)
+
+
+def atomic_csv(df, name, out=BL, index=True):
+    out.mkdir(parents=True, exist_ok=True)
+    tmp = str(out / f"{name}.csv") + ".tmp"
+    df.to_csv(tmp, index=index)
+    os.replace(tmp, out / f"{name}.csv")
