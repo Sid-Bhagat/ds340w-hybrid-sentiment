@@ -23,12 +23,13 @@ from figures import COLORS, INK, MUTED, save as save_fig  # noqa: E402
 CORE = ["M0", "M1", "M2", "M3", "PLACEBO", "LGBM", "LSTM", "M4"]
 
 
-def stats(r):
+def stats(r, ppy=252):
+    """ppy = periods per year (252 daily; 52 for the weekly Li model, where "days" counts weeks)."""
     r = r.dropna()
     wealth = (1 + r).cumprod()
     mean, t, _ = nw_mean(r)
-    return {"days": len(r), "ann_return": wealth.iloc[-1] ** (252 / len(r)) - 1, "ann_vol": r.std() * np.sqrt(252),
-            "sharpe": mean / r.std() * np.sqrt(252) if r.std() > 0 else np.nan,
+    return {"days": len(r), "ann_return": wealth.iloc[-1] ** (ppy / len(r)) - 1, "ann_vol": r.std() * np.sqrt(ppy),
+            "sharpe": mean / r.std() * np.sqrt(ppy) if r.std() > 0 else np.nan,
             "max_drawdown": (wealth / wealth.cummax() - 1).min(), "hit_rate": (r > 0).mean(),
             "cum_return": wealth.iloc[-1] - 1, "mean_daily_bps": 1e4 * mean, "nw_t": t}
 

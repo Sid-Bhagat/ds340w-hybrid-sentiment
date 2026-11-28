@@ -17,7 +17,7 @@ Verdict: no sentiment hypothesis confirmed; H1 reversed (Full t -2.53, Li-7 t -2
 data/processed now holds FINAL (2010-2023) data; pre-2023 copy in data/processed/pre2023/. STOPPED.
 
 Session 5 (2026-11-28): POST-HOLDOUT BASELINES per BASELINES_TASK.md (order 1,2,5,3,4,6; commit each).
-- [x] 1 diagnostics (ROC, classification_*.csv)  - [x] 2 profit  - [ ] 5 regression  - [ ] 3 Dong  - [ ] 4 Li  - [ ] 6 BASELINES.md
+- [x] 1 diagnostics (ROC, classification_*.csv)  - [x] 2 profit  - [x] 5 regression  - [ ] 3 Dong  - [ ] 4 Li  - [ ] 6 BASELINES.md
 New code: src/bl_*.py; outputs results/baselines/. Run with FINAL=1 from src/. pytest baseline 15 pass / 3 known seal fails.
 
 ## Phase checklist
@@ -33,7 +33,8 @@ New code: src/bl_*.py; outputs results/baselines/. Run with FINAL=1 from src/. p
 ## Background jobs
 | job | cmd | PID | log | started | expected output |
 |---|---|---|---|---|---|
-(all jobs finished: downloads, filter 1-4, finbert 1-4, symbol scan, membership, models, LSTM, Li-7 audit,
+(bl_regression 2869 DONE exit 0)
+(earlier jobs finished: downloads, filter 1-4, finbert 1-4, symbol scan, membership, models, LSTM, Li-7 audit,
  EDGAR fetch/build, models_m4, relevance, models_rel. Logs in logs/; none running.)
 Resume rule: check `ps -p 2091` and log tail before rerunning. HF resumes partial downloads (.incomplete in data/raw/.cache).
 
