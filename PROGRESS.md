@@ -16,7 +16,7 @@ Outputs: results/final_2023/ (2023-only tests), results/final_2023/pooled_2018_2
 Verdict: no sentiment hypothesis confirmed; H1 reversed (Full t -2.53, Li-7 t -2.27); H3 confirmed in-sample.
 data/processed now holds FINAL (2010-2023) data; pre-2023 copy in data/processed/pre2023/. STOPPED.
 
-Session 5 (2026-11-28): POST-HOLDOUT BASELINES per BASELINES_TASK.md (order 1,2,5,3,4,6; commit each).
+Session 5 (2026-11-28): POST-HOLDOUT BASELINES per BASELINES_TASK.md: ALL DONE (commits 5c01364..2e8e455, not pushed). See results/BASELINES.md.
 - [x] 1 diagnostics (ROC, classification_*.csv)  - [x] 2 profit  - [x] 5 regression  - [x] 3 Dong  - [x] 4 Li  - [x] 6 BASELINES.md
 New code: src/bl_*.py; outputs results/baselines/. Run with FINAL=1 from src/. pytest baseline 15 pass / 3 known seal fails.
 
