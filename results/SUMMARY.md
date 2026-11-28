@@ -750,3 +750,11 @@ vs shuffled is t 0.89.
 The FINAL rerun re-downloaded adjusted prices and added a target for 2022-12-30. Its 2018-2022 fold metrics
 differ from the frozen ones by at most 0.0043 AUC, 0.00045 log loss and 0.0031 accuracy. The frozen
 2018-2022 numbers above remain the reference.
+
+## POST-HOLDOUT BASELINE comparisons (added 2026-11-28, after the 2023 holdout was opened)
+**Post-holdout baseline**, not confirmatory. Nothing above (or in results/final_2023/) was changed. Full tables, method and bullets: **results/BASELINES.md**; decisions and deviations: DECISIONS.md, Session 5. Same folds, groups, seeds and preprocessing; no tuning on 2023.
+- Diagnostics: ROC curves (results/figures/roc_*.png); precision/recall/F1/confusion at 0.5 (results/classification_*.csv). The recomputed AUCs equal the reported ones.
+- Profit: 2018-22 5-day net decile long-short Sharpe of M0-M3 is 0.43-0.51 vs SPY buy-and-hold 0.52. In 2023 every Full-universe long-short loses (Sharpe -0.95 to -3.5) vs SPY 1.90. Li-7 long-only top-1 (M2) earns 29.7%/yr net in 2018-22 vs 15.4% for equal-weight Li-7. Figure: results/figures/cumulative_benchmarks.png.
+- Dong et al. (2024) RNN/GRU/1D-CNN/4-layer Transformer, Non and Sen: none beats M3 in 2018-22 (all |t| < 1.8). Sen vs Non is never significant in 2018-22. TimesNet was skipped (no clean install). Dong-style price-level replication: persistence has the lowest MSE in all 4 sample x period cells (0 of 10 nets beat it).
+- Li (2025) PCA-HMM, walk-forward and forward-filtered: weekly AUC 0.494 (2018-22) / 0.456 (2023). Daily M0 + Li states is worse than M1 (t -2.83) and M3 (t -2.85) in 2018-22 and level in 2023.
+- Next-day close regressions (OLS on M0-M3 inputs, LSTM): no Diebold-Mariano test beats persistence. Out-of-sample R2 on returns <= 0. R2 on close ~0.999 for every model, persistence included.
