@@ -89,7 +89,7 @@ robustness checks in advance.
 |---|---|---|---:|---:|
 | Training | 2010–2017 | Expanding window. The 2018 model is trained on 2010–2017. Later folds train on all earlier years. | 754,833 | 52.08% |
 | Test | 2018–2022 | Walk-forward folds. Each year is predicted by a model trained only on earlier years. | 575,301 | 39.69% |
-| Validation (unseen) | 2023 | Sealed (`FINAL=1` gate) until `FROZEN.md` was written. Opened once; the single holdout run is in `results/final_2023/`. | 119,271 | 8.23% |
+| Validation (unseen; the sealed holdout) | 2023 | Sealed (`FINAL=1` gate) until `FROZEN.md` was written. Opened once; the single holdout run is in `results/final_2023/`. | 119,271 | 8.23% |
 | **Total** | 2010–2023 | `data/processed/panel.parquet`, 558 tickers | **1,449,405** | **100%** |
 
 Counts are from `data/processed/panel.parquet` (2010-02-02 to 2023-12-28). Rows per year: 2010 79,869;
@@ -167,7 +167,21 @@ python src/export_models.py                # optional: quick-start models/ + sam
 # 5. Tests and hand check
 pytest tests/
 python src/hand_check.py --agree --input results/hand_check_llm_A.csv --col llm_label
+
+# 6. Post-holdout baselines (added after the 2023 holdout was opened; all read the 2023 fold, so FINAL=1)
+FINAL=1 python src/bl_diagnostics.py       # ROC curves + precision/recall/F1/confusion from existing preds (CPU, ~1 min)
+FINAL=1 python src/bl_profit.py            # profit stats, SPY/equal-weight benchmarks, Li-7 top-1, cumulative plot (CPU, ~2 min)
+FINAL=1 python src/bl_regression.py        # OLS M0-M3 + LSTM regressions of ret_next vs persistence, DM tests (CUDA, ~10 min)
+FINAL=1 python src/bl_download.py          # OHLCV for Li-7, SPY, Li's 12 series, 50-stock sample (yfinance, ~1 min)
+FINAL=1 python src/bl_dong.py              # Dong (2024) RNN/GRU/CNN/Transformer, Non + Sen (CUDA, ~80 min; resumable)
+FINAL=1 python src/bl_dong_rep.py          # Dong-style 50-day price-level replication (CUDA, ~45 min; resumable)
+FINAL=1 python src/bl_li.py                # Li (2025) PCA-HMM, walk-forward + forward-filtered, weekly + daily (CPU, ~5 min)
+FINAL=1 python src/bl_table.py             # comparison table for results/BASELINES.md (CPU, seconds)
 ```
+
+Step 6 was run in the background with `nohup` and logs in `logs/bl_*.log`; `bl_dong.py` and `bl_dong_rep.py` were
+chained in one job, and `bl_li.py` ran on CPU alongside it. `bl_seq.py`, `bl_eval.py` and `bl_common.py` are
+shared modules, not run directly.
 
 Do not re-run `python src/hand_check.py` without `--agree`. That draws the 200-headline sample again and
 overwrites the blind sample that annotators labelled.
@@ -190,11 +204,17 @@ its outputs are in `results/final_2023/`. You do not need `FINAL=1` to reproduce
 - **Tables:** CSV in `results/`, LaTeX in `results/tables/`.
 - **Li replication:** [Sid-Bhagat/li2025-pca-hmm-replication](https://github.com/Sid-Bhagat/li2025-pca-hmm-replication).
 - **Hand check of FinBERT labels:** `results/hand_check_agreement.md`.
+- **Baselines (added after the 2023 holdout was opened; post-holdout, not confirmatory):**
+  [`results/BASELINES.md`](results/BASELINES.md) (comparison table and summary), CSV/LaTeX in
+  [`results/baselines/`](results/baselines/), ROC curves in `results/figures/roc_*.png`
+  ([Full 2018-22](results/figures/roc_full_2018_2022.png), [Full 2023](results/figures/roc_full_2023.png),
+  [Li-7 2018-22](results/figures/roc_li7_2018_2022.png), [Li-7 2023](results/figures/roc_li7_2023.png)), and
+  cumulative returns vs benchmarks in
+  [`results/figures/cumulative_benchmarks.png`](results/figures/cumulative_benchmarks.png).
 
 ## Known limitations
 
 - Survivorship bias is reduced by historical membership, not removed. 203 delisted names have no price data.
 - FNSPID coverage is thin in 2021 (about 62k headlines, against 109k in 2022).
-- The owner's own hand labels (`my_label`) in `results/hand_check.csv` are not yet filled in. The reference
-  labels are two LLM annotators, not a human.
+- FinBERT validation uses two LLM annotators (Claude Opus 5.5 and Claude Haiku 5.5); no human labels were collected.
 - The 2023 holdout was run once. Rerunning it with `FINAL=1` would not be a new test.
