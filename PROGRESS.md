@@ -6,10 +6,7 @@ Updated: 2026-11-07 15:15. Project root: /home/sid/ds340w (venv: .venv, `source 
 Session 3 (resumed 12:50 Sat). Sid's new plan: Step1 Li-7 + ticker aliases -> Step2 Phase 1c
 historical membership (HARD STOP 14:30, else revert to current constituents) -> Phases 2,3,3b,4.
 3b: start only if Phase 3 done by 19:00, drop if not done 22:00. All pre-2023 + MORNING_REPORT by 23:00.
-Step 1 DONE 12:58. Step 2 (1c) DONE 13:06: membership.parquet mask, 107/310 removed recovered.
-Phase 2 DONE 13:08 (panel 1,329,657 rows, 545 tickers; 13/13 leakage tests pass).
-Phase 3 DONE 13:12 (models.py 2 min, evaluate.py -> results/*.csv + tables/*.tex).
-Phase 3b LSTM DONE 13:13 (evaluate rerun incl. LSTM). Figures DONE 13:20.
+Steps 1-2 + Phases 2, 3, 3b, 4 DONE 12:58-13:20 Sat (panel 1,329,657 rows; details in git history).
 Sessions 3-3e (12:50-14:45): steps 1-2, phases 2-4, audit, robustness, M4, _rel, _irr (see DECISIONS.md).
 Session 4 DONE (15:15): infra fixes + gate passed (option 1); 2023 HOLDOUT RUN ONCE with FINAL=1 per FROZEN.md.
 Outputs: results/final_2023/ (2023-only tests), results/final_2023/pooled_2018_2023/; figures now 2018-23.
@@ -33,9 +30,7 @@ New code: src/bl_*.py; outputs results/baselines/. Run with FINAL=1 from src/. p
 ## Background jobs
 | job | cmd | PID | log | started | expected output |
 |---|---|---|---|---|---|
-(bl_regression 2869 DONE exit 0)
-(bl_dong + bl_dong_rep DONE: 48 + 120 checkpoints)
-(bl_li DONE, 3rd run; runs 1-2 failed on dtype / missing p_high, fixed)
+(bl_regression, bl_dong + bl_dong_rep (48 + 120 ckpts), bl_li (3rd run; runs 1-2 failed on dtype/p_high) all DONE 11-28)
 (earlier jobs finished: downloads, filter 1-4, finbert 1-4, symbol scan, membership, models, LSTM, Li-7 audit,
  EDGAR fetch/build, models_m4, relevance, models_rel. Logs in logs/; none running.)
 Resume rule: check `ps -p 2091` and log tail before rerunning. HF resumes partial downloads (.incomplete in data/raw/.cache).
@@ -62,5 +57,4 @@ Resume rule: check `ps -p 2091` and log tail before rerunning. HF resumes partia
 - Sid TODO: fill my_label in results/hand_check.csv (positive/neutral/negative), then `python src/hand_check.py --agree`.
 - 2021 news is thin (62k vs 109k in 2022); check per-stock coverage in Phase 2. Survivorship reduced by 1c, not removed (203 delisted names missing).
 - 2026-11-15 14:48 publishing prep (course submission): README.md, requirements.txt (102 pins), EDGAR UA from SEC_USER_AGENT, docs/ ignored, hand-check artifacts committed (55bf23b, 88c802c). Not pushed. Email remains in history of cdec6c8 (not rewritten).
-- 2026-11-15 14:59 BG JOB export_models: `nohup .venv/bin/python src/export_models.py > logs/export_models.log`; expected models/*, sample/sample_2022.csv.gz
-- 2026-11-15 15:03 export_models DONE (exit 0): refit 2022 fold == committed metrics (max diff 0; preds diff 0 incl. LSTM); sample 7,263 rows/27 tickers/0.61 MB; quickstart.py OK. Not running.
+- 2026-11-15 export_models DONE (exit 0; logs/export_models.log): refit 2022 fold == committed metrics; quickstart OK.
