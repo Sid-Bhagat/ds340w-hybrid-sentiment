@@ -43,7 +43,6 @@ Resume rule: check `ps -p 2091` and log tail before rerunning. HF resumes partia
 
 ## Verified checks log
 - 2026-11-07 05:53-06:35 Phase 1 checks (cuda ok; both FNSPID files size+sha256 == HF; filter/finbert/hand_check counts) - see git history of this file (commit 8232f59)
-
 - 2026-11-07 12:55 filter pass3 (aliases): 1,202,648 rows, 462 tickers, 0 nulls, max trade 2022-12-30; finbert3 scored 19,561 new; news_scored 1,202,648 rows
 - 2026-11-07 13:05 membership: 751 cos, 441 current + 107 recovered removed priced; priced/day 344 (2010)..472 (2022). filter pass4 1,387,883 rows 553 tickers; finbert4 +106,718; news_scored 1,387,883 rows
 - 2026-11-07 13:07 panel.parquet 1,329,657 x 27, 2010-02-02..2022-12-29, 0 nulls, y mean .499; market.parquet 3252; regimes.parquet 13742 (5 folds); pytest 13 passed
