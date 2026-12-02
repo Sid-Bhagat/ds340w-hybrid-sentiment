@@ -1,8 +1,9 @@
 # Minimal, CPU-only requirements for quickstart.py (no CUDA, no data download).
-# Same versions as the full pipeline venv; torch is the CPU wheel from the PyTorch index.
+# Same versions as the full pipeline venv. On Linux and Windows the PyTorch index supplies torch 2.6.0+cpu;
+# on Apple Silicon it supplies the standard macOS build (there is no +cpu build for macOS, so torch is not pinned to +cpu).
 --extra-index-url https://download.pytorch.org/whl/cpu
 numpy==2.4.6
 pandas==3.1.1
 scipy==1.17.1
 lightgbm==4.7.0
-torch==2.6.0+cpu
+torch==2.6.0

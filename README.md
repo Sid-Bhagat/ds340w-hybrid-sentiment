@@ -12,6 +12,15 @@ uv pip install -r requirements-quickstart.txt
 python quickstart.py
 ```
 
+Platform notes:
+
+- **Linux, and macOS on Apple Silicon:** the commands above work as written. uv downloads Python 3.11 if it is
+  not installed.
+- **macOS:** LightGBM needs OpenMP from Homebrew, so run `brew install libomp` first. Intel Macs are not
+  supported, because PyTorch 2.6 has no Intel macOS build.
+- **Windows (PowerShell):** activate with `.venv-quick\Scripts\activate` instead of `source ...`. The other
+  commands are the same.
+
 `quickstart.py` prints accuracy, AUC and log loss for M0–M3 (logistic), LightGBM and the LSTM on the
 sample's 2022 rows, next to the committed full-panel 2022 numbers. The sample has 27 tickers (the Li-7
 stocks plus 20 random S&P 500 members), so its metrics will not exactly match the full-panel results.
@@ -136,6 +145,7 @@ start over.
 # 0. Universe, prices, membership
 python -c "import sys; sys.path.insert(0, 'src'); import prices; prices.get_universe()"   # writes universe.csv
 python src/prices.py                       # yfinance prices + SPY (2010 to 2022 unless FINAL=1)
+python src/download_membership.py          # fja05680/sp500 membership file, pinned commit (size + sha256 check)
 python src/membership.py                   # historical membership mask + prices of removed members
 
 # 1. News
