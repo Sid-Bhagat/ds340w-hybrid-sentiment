@@ -203,6 +203,37 @@ design: `test_2023_sealed`, one case of `test_8k_timing_rule`, and the max-date 
 **Sealed 2023 run:** `FINAL=1` opens 2023. It has already been run once, following `results/FROZEN.md`, and
 its outputs are in `results/final_2023/`. You do not need `FINAL=1` to reproduce the 2018–2022 results.
 
+### Reproducing everything from scratch (one script)
+
+The step list above does not show three things the committed results depend on: the frozen S&P 500 list,
+the `data/processed/pre2023/` snapshot that the baselines read, and the `FINAL=1` rerun for 2023.
+`reproduce_from_scratch.sh` runs the whole sequence in the original order (DECISIONS.md, Sessions 3–5):
+the pre-2023 run → snapshot → the 2023 holdout run → the post-holdout baselines. Then
+`compare_to_committed.py` prints the fresh numbers next to the committed ones.
+
+```bash
+git clone https://github.com/Sid-Bhagat/ds340w-hybrid-sentiment ds340w-repro && cd ds340w-repro
+uv venv --python 3.11 .venv && source .venv/bin/activate
+uv pip install -r requirements.txt
+export SEC_USER_AGENT="Your Name your@email.com"
+nohup ./reproduce_from_scratch.sh > logs_repro.txt 2>&1 &
+tail -f logs_repro.txt                     # Ctrl+C stops watching; the run continues
+python compare_to_committed.py             # when it prints "All steps done"
+```
+
+- It needs an NVIDIA GPU and about 35 GB of free disk, because the two FNSPID files are 5.7 GB and 23.2 GB.
+  The run takes several hours. Each step logs to `logs/repro/<step>.log` and prints how long it took.
+- It is resumable. A finished step is skipped on the next run, and an interrupted FinBERT run continues
+  from its checkpoint. Delete `logs/repro/` to start over.
+- The universe is the S&P 500 list saved on 2026-11-07 (`frozen/universe.csv`), not today's list.
+- **Expect small differences.** Prices are re-downloaded from yfinance, which revises history, and cuDNN
+  LSTM training is not bit-deterministic. On the earlier rerun this moved pooled AUC by at most 0.0043
+  (DECISIONS.md, Session 4b). `compare_to_committed.py` checks the pattern: whether each p-value is on the
+  same side of 0.05, whether each t-stat (when significant), coefficient and Sharpe ratio has the same sign,
+  and whether AUC, accuracy and log loss are within 0.01.
+- The quick-start export (`export_models.py`) and the hand check are not rerun. They are not part of the
+  results.
+
 **Li (2025) replication:** the from-scratch replication of Li (2025) is a separate assignment, in its own repository: [Sid-Bhagat/li2025-pca-hmm-replication](https://github.com/Sid-Bhagat/li2025-pca-hmm-replication).
 
 ## Results
