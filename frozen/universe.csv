@@ -1,0 +1,504 @@
+ticker,name,sector,yf_ticker,li_group
+MMM,3M,Industrials,MMM,False
+AOS,A. O. Smith,Industrials,AOS,False
+ABT,Abbott Laboratories,Health Care,ABT,False
+ABBV,AbbVie,Health Care,ABBV,False
+ACN,Accenture,Information Technology,ACN,False
+ADBE,Adobe Inc.,Information Technology,ADBE,False
+AMD,Advanced Micro Devices,Information Technology,AMD,False
+AES,AES Corporation,Utilities,AES,False
+AFL,Aflac,Financials,AFL,False
+A,Agilent Technologies,Health Care,A,False
+APD,Air Products,Materials,APD,False
+ABNB,Airbnb,Consumer Discretionary,ABNB,False
+AKAM,Akamai Technologies,Information Technology,AKAM,False
+ALB,Albemarle Corporation,Materials,ALB,False
+ARE,Alexandria Real Estate Equities,Real Estate,ARE,False
+ALGN,Align Technology,Health Care,ALGN,False
+ALLE,Allegion,Industrials,ALLE,False
+LNT,Alliant Energy,Utilities,LNT,False
+ALL,Allstate,Financials,ALL,False
+GOOGL,Alphabet Inc. (Class A),Communication Services,GOOGL,True
+GOOG,Alphabet Inc. (Class C),Communication Services,GOOG,False
+MO,Altria,Consumer Staples,MO,False
+AMZN,Amazon,Consumer Discretionary,AMZN,True
+AMCR,Amcor,Materials,AMCR,False
+AEE,Ameren,Utilities,AEE,False
+AEP,American Electric Power,Utilities,AEP,False
+AXP,American Express,Financials,AXP,False
+AIG,American International Group,Financials,AIG,False
+AMT,American Tower,Real Estate,AMT,False
+AWK,American Water Works,Utilities,AWK,False
+AMP,Ameriprise Financial,Financials,AMP,False
+AME,Ametek,Industrials,AME,False
+AMGN,Amgen,Health Care,AMGN,False
+APH,Amphenol,Information Technology,APH,False
+ADI,Analog Devices,Information Technology,ADI,False
+AON,Aon plc,Financials,AON,False
+APA,APA Corporation,Energy,APA,False
+APO,Apollo Global Management,Financials,APO,False
+AAPL,Apple Inc.,Information Technology,AAPL,True
+AMAT,Applied Materials,Information Technology,AMAT,False
+APP,AppLovin,Communication Services,APP,False
+APTV,Aptiv,Consumer Discretionary,APTV,False
+ACGL,Arch Capital Group,Financials,ACGL,False
+ADM,Archer Daniels Midland,Consumer Staples,ADM,False
+ARES,Ares Management,Financials,ARES,False
+ANET,Arista Networks,Information Technology,ANET,False
+AJG,Arthur J. Gallagher & Co.,Financials,AJG,False
+AIZ,Assurant,Financials,AIZ,False
+T,AT&T,Communication Services,T,False
+ATO,Atmos Energy,Utilities,ATO,False
+ADSK,Autodesk,Information Technology,ADSK,False
+ADP,Automatic Data Processing,Industrials,ADP,False
+AZO,AutoZone,Consumer Discretionary,AZO,False
+AVY,Avery Dennison,Materials,AVY,False
+AXON,Axon Enterprise,Industrials,AXON,False
+BKR,Baker Hughes,Energy,BKR,False
+BALL,Ball Corporation,Materials,BALL,False
+BAC,Bank of America,Financials,BAC,False
+BAX,Baxter International,Health Care,BAX,False
+BDX,Becton Dickinson,Health Care,BDX,False
+BRK.B,Berkshire Hathaway,Financials,BRK-B,False
+BBY,Best Buy,Consumer Discretionary,BBY,False
+TECH,Bio-Techne,Health Care,TECH,False
+BIIB,Biogen,Health Care,BIIB,False
+BLK,BlackRock,Financials,BLK,False
+BX,Blackstone Inc.,Financials,BX,False
+XYZ,"Block, Inc.",Financials,XYZ,False
+BE,Bloom Energy,Industrials,BE,False
+BNY,BNY Mellon,Financials,BNY,False
+BA,Boeing,Industrials,BA,False
+BKNG,Booking Holdings,Consumer Discretionary,BKNG,False
+BSX,Boston Scientific,Health Care,BSX,False
+BMY,Bristol Myers Squibb,Health Care,BMY,False
+AVGO,Broadcom,Information Technology,AVGO,False
+BR,Broadridge Financial Solutions,Industrials,BR,False
+BRO,Brown & Brown,Financials,BRO,False
+BF.B,Brown–Forman,Consumer Staples,BF-B,False
+BG,Bunge Global,Consumer Staples,BG,False
+BXP,"BXP, Inc.",Real Estate,BXP,False
+CHRW,C.H. Robinson,Industrials,CHRW,False
+CDNS,Cadence Design Systems,Information Technology,CDNS,False
+CPT,Camden Property Trust,Real Estate,CPT,False
+COF,Capital One,Financials,COF,False
+CAH,Cardinal Health,Health Care,CAH,False
+CCL,Carnival Corporation,Consumer Discretionary,CCL,False
+CARR,Carrier Global,Industrials,CARR,False
+CVNA,Carvana,Consumer Discretionary,CVNA,False
+CASY,Casey's,Consumer Staples,CASY,False
+CAT,Caterpillar Inc.,Industrials,CAT,False
+CBOE,Cboe Global Markets,Financials,CBOE,False
+CBRE,CBRE Group,Real Estate,CBRE,False
+CDW,CDW Corporation,Information Technology,CDW,False
+COR,Cencora,Health Care,COR,False
+CNC,Centene Corporation,Health Care,CNC,False
+CNP,CenterPoint Energy,Utilities,CNP,False
+CF,CF Industries,Materials,CF,False
+CRL,Charles River Laboratories,Health Care,CRL,False
+SCHW,Charles Schwab Corporation,Financials,SCHW,False
+CHTR,Charter Communications,Communication Services,CHTR,False
+CVX,Chevron Corporation,Energy,CVX,False
+CMG,Chipotle Mexican Grill,Consumer Discretionary,CMG,False
+CB,Chubb Limited,Financials,CB,False
+CHD,Church & Dwight,Consumer Staples,CHD,False
+CIEN,Ciena,Information Technology,CIEN,False
+CI,Cigna,Health Care,CI,False
+CINF,Cincinnati Financial,Financials,CINF,False
+CTAS,Cintas,Industrials,CTAS,False
+CSCO,Cisco,Information Technology,CSCO,False
+C,Citigroup,Financials,C,False
+CFG,Citizens Financial Group,Financials,CFG,False
+CLX,Clorox,Consumer Staples,CLX,False
+CME,CME Group,Financials,CME,False
+CMS,CMS Energy,Utilities,CMS,False
+KO,Coca-Cola Company (The),Consumer Staples,KO,False
+CTSH,Cognizant,Information Technology,CTSH,False
+COHR,Coherent Corp.,Information Technology,COHR,False
+COIN,Coinbase,Financials,COIN,False
+CL,Colgate-Palmolive,Consumer Staples,CL,False
+CMCSA,Comcast,Communication Services,CMCSA,False
+FIX,Comfort Systems USA,Industrials,FIX,False
+COP,ConocoPhillips,Energy,COP,False
+ED,Consolidated Edison,Utilities,ED,False
+STZ,Constellation Brands,Consumer Staples,STZ,False
+CEG,Constellation Energy,Utilities,CEG,False
+COO,Cooper Companies (The),Health Care,COO,False
+CPRT,Copart,Industrials,CPRT,False
+GLW,Corning Inc.,Information Technology,GLW,False
+CPAY,Corpay,Financials,CPAY,False
+CSGP,CoStar Group,Real Estate,CSGP,False
+COST,Costco,Consumer Staples,COST,False
+CRH,CRH plc,Materials,CRH,False
+CRWD,CrowdStrike,Information Technology,CRWD,False
+CCI,Crown Castle,Real Estate,CCI,False
+CSX,CSX Corporation,Industrials,CSX,False
+CMI,Cummins,Industrials,CMI,False
+CVS,CVS Health,Health Care,CVS,False
+DHR,Danaher Corporation,Health Care,DHR,False
+DRI,Darden Restaurants,Consumer Discretionary,DRI,False
+DDOG,Datadog,Information Technology,DDOG,False
+DVA,DaVita,Health Care,DVA,False
+DECK,Deckers Brands,Consumer Discretionary,DECK,False
+DE,Deere & Company,Industrials,DE,False
+DELL,Dell Technologies,Information Technology,DELL,False
+DAL,Delta Air Lines,Industrials,DAL,False
+DVN,Devon Energy,Energy,DVN,False
+DXCM,Dexcom,Health Care,DXCM,False
+FANG,Diamondback Energy,Energy,FANG,False
+DLR,Digital Realty,Real Estate,DLR,False
+DG,Dollar General,Consumer Staples,DG,False
+DLTR,Dollar Tree,Consumer Staples,DLTR,False
+D,Dominion Energy,Utilities,D,False
+DPZ,Domino's,Consumer Discretionary,DPZ,False
+DASH,DoorDash,Consumer Discretionary,DASH,False
+DOV,Dover Corporation,Industrials,DOV,False
+DOW,Dow Inc.,Materials,DOW,False
+DHI,D. R. Horton,Consumer Discretionary,DHI,False
+DTE,DTE Energy,Utilities,DTE,False
+DUK,Duke Energy,Utilities,DUK,False
+DD,DuPont,Industrials,DD,False
+ETN,Eaton Corporation,Industrials,ETN,False
+EBAY,eBay Inc.,Consumer Discretionary,EBAY,False
+ECHO,EchoStar,Communication Services,ECHO,False
+ECL,Ecolab,Materials,ECL,False
+EIX,Edison International,Utilities,EIX,False
+EW,Edwards Lifesciences,Health Care,EW,False
+ELV,Elevance Health,Health Care,ELV,False
+EME,Emcor,Industrials,EME,False
+EMR,Emerson Electric,Industrials,EMR,False
+ETR,Entergy,Utilities,ETR,False
+EOG,EOG Resources,Energy,EOG,False
+EQT,EQT Corporation,Energy,EQT,False
+EFX,Equifax,Industrials,EFX,False
+EQIX,Equinix,Real Estate,EQIX,False
+ERIE,Erie Indemnity,Financials,ERIE,False
+ESS,Essex Property Trust,Real Estate,ESS,False
+EL,Estée Lauder Companies (The),Consumer Staples,EL,False
+EG,Everest Group,Financials,EG,False
+EVRG,Evergy,Utilities,EVRG,False
+P,Everpure,Information Technology,P,False
+ES,Eversource Energy,Utilities,ES,False
+EXC,Exelon,Utilities,EXC,False
+EXE,Expand Energy,Energy,EXE,False
+EXPE,Expedia Group,Consumer Discretionary,EXPE,False
+EXPD,Expeditors International,Industrials,EXPD,False
+EXR,Extra Space Storage,Real Estate,EXR,False
+XOM,ExxonMobil,Energy,XOM,False
+FFIV,"F5, Inc.",Information Technology,FFIV,False
+FDS,FactSet,Financials,FDS,False
+FICO,Fair Isaac,Information Technology,FICO,False
+FAST,Fastenal,Industrials,FAST,False
+FRT,Federal Realty Investment Trust,Real Estate,FRT,False
+FDX,FedEx,Industrials,FDX,False
+FDXF,FedEx Freight,Industrials,FDXF,False
+FERG,Ferguson Enterprises,Industrials,FERG,False
+FIS,Fidelity National Information Services,Financials,FIS,False
+FITB,Fifth Third Bancorp,Financials,FITB,False
+FSLR,First Solar,Information Technology,FSLR,False
+FE,FirstEnergy,Utilities,FE,False
+FISV,Fiserv,Financials,FISV,False
+FLEX,Flex Ltd.,Information Technology,FLEX,False
+F,Ford Motor Company,Consumer Discretionary,F,False
+FTNT,Fortinet,Information Technology,FTNT,False
+FTV,Fortive,Industrials,FTV,False
+FOXA,Fox Corporation (Class A),Communication Services,FOXA,False
+FOX,Fox Corporation (Class B),Communication Services,FOX,False
+BEN,Franklin Resources,Financials,BEN,False
+FCX,Freeport-McMoRan,Materials,FCX,False
+GRMN,Garmin,Consumer Discretionary,GRMN,False
+IT,Gartner,Information Technology,IT,False
+GE,GE Aerospace,Industrials,GE,False
+GEHC,GE HealthCare,Health Care,GEHC,False
+GEV,GE Vernova,Industrials,GEV,False
+GEN,Gen Digital,Information Technology,GEN,False
+GNRC,Generac,Industrials,GNRC,False
+GD,General Dynamics,Industrials,GD,False
+GIS,General Mills,Consumer Staples,GIS,False
+GM,General Motors,Consumer Discretionary,GM,False
+GPC,Genuine Parts Company,Consumer Discretionary,GPC,False
+GILD,Gilead Sciences,Health Care,GILD,False
+GPN,Global Payments,Financials,GPN,False
+GL,Globe Life,Financials,GL,False
+GDDY,GoDaddy,Information Technology,GDDY,False
+GS,Goldman Sachs,Financials,GS,False
+HAL,Halliburton,Energy,HAL,False
+HIG,Hartford (The),Financials,HIG,False
+HAS,Hasbro,Consumer Discretionary,HAS,False
+HCA,HCA Healthcare,Health Care,HCA,False
+DOC,Healthpeak Properties,Real Estate,DOC,False
+HSIC,Henry Schein,Health Care,HSIC,False
+HSY,Hershey Company (The),Consumer Staples,HSY,False
+HPE,Hewlett Packard Enterprise,Information Technology,HPE,False
+HLT,Hilton Worldwide,Consumer Discretionary,HLT,False
+HD,Home Depot (The),Consumer Discretionary,HD,False
+HONA,Honeywell Aerospace,Industrials,HONA,False
+HON,Honeywell Technologies,Industrials,HON,False
+HRL,Hormel Foods,Consumer Staples,HRL,False
+HST,Host Hotels & Resorts,Real Estate,HST,False
+HWM,Howmet Aerospace,Industrials,HWM,False
+HPQ,HP Inc.,Information Technology,HPQ,False
+HUBB,Hubbell Incorporated,Industrials,HUBB,False
+HUM,Humana,Health Care,HUM,False
+HBAN,Huntington Bancshares,Financials,HBAN,False
+HII,Huntington Ingalls Industries,Industrials,HII,False
+IBM,IBM,Information Technology,IBM,False
+IEX,IDEX Corporation,Industrials,IEX,False
+IDXX,Idexx Laboratories,Health Care,IDXX,False
+ITW,Illinois Tool Works,Industrials,ITW,False
+ILMN,"Illumina, Inc.",Health Care,ILMN,False
+INCY,Incyte,Health Care,INCY,False
+IR,Ingersoll Rand,Industrials,IR,False
+PODD,Insulet Corporation,Health Care,PODD,False
+INTC,Intel,Information Technology,INTC,False
+IBKR,Interactive Brokers,Financials,IBKR,False
+ICE,Intercontinental Exchange,Financials,ICE,False
+IFF,International Flavors & Fragrances,Materials,IFF,False
+IP,International Paper,Materials,IP,False
+INTU,Intuit,Information Technology,INTU,False
+ISRG,Intuitive Surgical,Health Care,ISRG,False
+IVZ,Invesco,Financials,IVZ,False
+INVH,Invitation Homes,Real Estate,INVH,False
+IQV,IQVIA,Health Care,IQV,False
+IRM,Iron Mountain,Real Estate,IRM,False
+JBHT,J.B. Hunt,Industrials,JBHT,False
+JBL,Jabil,Information Technology,JBL,False
+JKHY,Jack Henry & Associates,Financials,JKHY,False
+J,Jacobs Solutions,Industrials,J,False
+JNJ,Johnson & Johnson,Health Care,JNJ,False
+JCI,Johnson Controls,Industrials,JCI,False
+JPM,JPMorgan Chase,Financials,JPM,False
+KDP,Keurig Dr Pepper,Consumer Staples,KDP,False
+KEY,KeyCorp,Financials,KEY,False
+KEYS,Keysight Technologies,Information Technology,KEYS,False
+KMB,Kimberly-Clark,Consumer Staples,KMB,False
+KIM,Kimco Realty,Real Estate,KIM,False
+KMI,Kinder Morgan,Energy,KMI,False
+KKR,KKR & Co.,Financials,KKR,False
+KLAC,KLA Corporation,Information Technology,KLAC,False
+KHC,Kraft Heinz,Consumer Staples,KHC,False
+KR,Kroger,Consumer Staples,KR,False
+LHX,L3Harris,Industrials,LHX,False
+LH,Labcorp,Health Care,LH,False
+LRCX,Lam Research,Information Technology,LRCX,False
+LVS,Las Vegas Sands,Consumer Discretionary,LVS,False
+LDOS,Leidos,Industrials,LDOS,False
+LEN,Lennar,Consumer Discretionary,LEN,False
+LII,Lennox International,Industrials,LII,False
+LLY,Lilly (Eli),Health Care,LLY,False
+LIN,Linde plc,Materials,LIN,False
+LYV,Live Nation Entertainment,Communication Services,LYV,False
+LMT,Lockheed Martin,Industrials,LMT,False
+L,Loews Corporation,Financials,L,False
+LOW,Lowe's,Consumer Discretionary,LOW,False
+LULU,Lululemon Athletica,Consumer Discretionary,LULU,False
+LITE,Lumentum,Information Technology,LITE,False
+LYB,LyondellBasell,Materials,LYB,False
+MTB,M&T Bank,Financials,MTB,False
+MPC,Marathon Petroleum,Energy,MPC,False
+MAR,Marriott International,Consumer Discretionary,MAR,False
+MRSH,Marsh McLennan,Financials,MRSH,False
+MLM,Martin Marietta Materials,Materials,MLM,False
+MRVL,Marvell Technology,Information Technology,MRVL,False
+MAS,Masco,Industrials,MAS,False
+MA,Mastercard,Financials,MA,False
+MKC,McCormick & Company,Consumer Staples,MKC,False
+MCD,McDonald's,Consumer Discretionary,MCD,False
+MCK,McKesson,Health Care,MCK,False
+MDT,Medtronic,Health Care,MDT,False
+MRK,Merck & Co.,Health Care,MRK,False
+META,Meta Platforms,Communication Services,META,True
+MET,MetLife,Financials,MET,False
+MTD,Mettler Toledo,Health Care,MTD,False
+MGM,MGM Resorts,Consumer Discretionary,MGM,False
+MCHP,Microchip Technology,Information Technology,MCHP,False
+MU,Micron Technology,Information Technology,MU,False
+MSFT,Microsoft,Information Technology,MSFT,True
+MAA,Mid-America Apartment Communities,Real Estate,MAA,False
+MRNA,Moderna,Health Care,MRNA,False
+MDLZ,Mondelez International,Consumer Staples,MDLZ,False
+MPWR,Monolithic Power Systems,Information Technology,MPWR,False
+MNST,Monster Beverage,Consumer Staples,MNST,False
+MCO,Moody's Corporation,Financials,MCO,False
+MS,Morgan Stanley,Financials,MS,False
+MOS,Mosaic Company (The),Materials,MOS,False
+MSI,Motorola Solutions,Information Technology,MSI,False
+MSCI,MSCI,Financials,MSCI,False
+NDAQ,"Nasdaq, Inc.",Financials,NDAQ,False
+NTAP,NetApp,Information Technology,NTAP,False
+NFLX,Netflix,Communication Services,NFLX,False
+NEM,Newmont,Materials,NEM,False
+NWSA,News Corp (Class A),Communication Services,NWSA,False
+NWS,News Corp (Class B),Communication Services,NWS,False
+NEE,NextEra Energy,Utilities,NEE,False
+NKE,"Nike, Inc.",Consumer Discretionary,NKE,False
+NI,NiSource,Utilities,NI,False
+NDSN,Nordson Corporation,Industrials,NDSN,False
+NSC,Norfolk Southern,Industrials,NSC,False
+NTRS,Northern Trust,Financials,NTRS,False
+NOC,Northrop Grumman,Industrials,NOC,False
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,NCLH,False
+NRG,NRG Energy,Utilities,NRG,False
+NUE,Nucor,Materials,NUE,False
+NVDA,Nvidia,Information Technology,NVDA,True
+NVR,"NVR, Inc.",Consumer Discretionary,NVR,False
+NXPI,NXP Semiconductors,Information Technology,NXPI,False
+ORLY,O'Reilly Automotive,Consumer Discretionary,ORLY,False
+OXY,Occidental Petroleum,Energy,OXY,False
+OKTA,"Okta, Inc.",Information Technology,OKTA,False
+ODFL,Old Dominion,Industrials,ODFL,False
+OMC,Omnicom Group,Communication Services,OMC,False
+ON,ON Semiconductor,Information Technology,ON,False
+OKE,Oneok,Energy,OKE,False
+ORCL,Oracle Corporation,Information Technology,ORCL,False
+OTIS,Otis Worldwide,Industrials,OTIS,False
+PCAR,Paccar,Industrials,PCAR,False
+PKG,Packaging Corporation of America,Materials,PKG,False
+PLTR,Palantir Technologies,Information Technology,PLTR,False
+PANW,Palo Alto Networks,Information Technology,PANW,False
+PH,Parker Hannifin,Industrials,PH,False
+PAYX,Paychex,Industrials,PAYX,False
+PYPL,PayPal,Financials,PYPL,False
+PNR,Pentair,Industrials,PNR,False
+PEP,PepsiCo,Consumer Staples,PEP,False
+PFE,Pfizer,Health Care,PFE,False
+PCG,PG&E Corporation,Utilities,PCG,False
+PM,Philip Morris International,Consumer Staples,PM,False
+PSX,Phillips 66,Energy,PSX,False
+PNW,Pinnacle West Capital,Utilities,PNW,False
+PNC,PNC Financial Services,Financials,PNC,False
+PPG,PPG Industries,Materials,PPG,False
+PPL,PPL Corporation,Utilities,PPL,False
+PFG,Principal Financial Group,Financials,PFG,False
+PG,Procter & Gamble,Consumer Staples,PG,False
+PGR,Progressive Corporation,Financials,PGR,False
+PLD,Prologis,Real Estate,PLD,False
+PRU,Prudential Financial,Financials,PRU,False
+PTC,PTC Inc.,Information Technology,PTC,False
+PEG,Public Service Enterprise Group,Utilities,PEG,False
+PSA,Public Storage,Real Estate,PSA,False
+PHM,PulteGroup,Consumer Discretionary,PHM,False
+Q,Qnity Electronics,Information Technology,Q,False
+QCOM,Qualcomm,Information Technology,QCOM,False
+PWR,Quanta Services,Industrials,PWR,False
+DGX,Quest Diagnostics,Health Care,DGX,False
+RL,Ralph Lauren Corporation,Consumer Discretionary,RL,False
+RJF,Raymond James Financial,Financials,RJF,False
+RDDT,Reddit,Communication Services,RDDT,False
+O,Realty Income,Real Estate,O,False
+REG,Regency Centers,Real Estate,REG,False
+REGN,Regeneron Pharmaceuticals,Health Care,REGN,False
+RF,Regions Financial Corporation,Financials,RF,False
+RSG,Republic Services,Industrials,RSG,False
+RMD,ResMed,Health Care,RMD,False
+RVTY,Revvity,Health Care,RVTY,False
+HOOD,Robinhood Markets,Financials,HOOD,False
+ROK,Rockwell Automation,Industrials,ROK,False
+ROL,"Rollins, Inc.",Industrials,ROL,False
+ROP,Roper Technologies,Information Technology,ROP,False
+ROST,Ross Stores,Consumer Discretionary,ROST,False
+RCL,Royal Caribbean Group,Consumer Discretionary,RCL,False
+RTX,RTX Corporation,Industrials,RTX,False
+SPGI,S&P Global,Financials,SPGI,False
+CRM,Salesforce,Information Technology,CRM,False
+SNDK,Sandisk,Information Technology,SNDK,False
+SBAC,SBA Communications,Real Estate,SBAC,False
+SLB,Schlumberger,Energy,SLB,False
+STX,Seagate Technology,Information Technology,STX,False
+SRE,Sempra,Utilities,SRE,False
+NOW,ServiceNow,Information Technology,NOW,False
+SHW,Sherwin-Williams,Materials,SHW,False
+SPG,Simon Property Group,Real Estate,SPG,False
+SKYD,Skydance,Communication Services,SKYD,False
+SWKS,Skyworks Solutions,Information Technology,SWKS,False
+SJM,J.M. Smucker Company (The),Consumer Staples,SJM,False
+SW,Smurfit Westrock,Materials,SW,False
+SNA,Snap-on,Industrials,SNA,False
+SOLV,Solventum,Health Care,SOLV,False
+SO,Southern Company,Utilities,SO,False
+LUV,Southwest Airlines,Industrials,LUV,False
+SWK,Stanley Black & Decker,Industrials,SWK,False
+SBUX,Starbucks,Consumer Discretionary,SBUX,False
+STT,State Street Corporation,Financials,STT,False
+STLD,Steel Dynamics,Materials,STLD,False
+STE,Steris,Health Care,STE,False
+SYK,Stryker Corporation,Health Care,SYK,False
+SMCI,Supermicro,Information Technology,SMCI,False
+SYF,Synchrony Financial,Financials,SYF,False
+SNPS,Synopsys,Information Technology,SNPS,False
+SYY,Sysco,Consumer Staples,SYY,False
+TMUS,T-Mobile US,Communication Services,TMUS,False
+TROW,T. Rowe Price,Financials,TROW,False
+TTWO,Take-Two Interactive,Communication Services,TTWO,False
+TPR,"Tapestry, Inc.",Consumer Discretionary,TPR,False
+TRGP,Targa Resources,Energy,TRGP,False
+TGT,Target Corporation,Consumer Staples,TGT,False
+TEL,TE Connectivity,Information Technology,TEL,False
+TDY,Teledyne Technologies,Information Technology,TDY,False
+TER,Teradyne,Information Technology,TER,False
+TSLA,"Tesla, Inc.",Consumer Discretionary,TSLA,True
+TXN,Texas Instruments,Information Technology,TXN,False
+TPL,Texas Pacific Land Corporation,Energy,TPL,False
+TXT,Textron,Industrials,TXT,False
+TMO,Thermo Fisher Scientific,Health Care,TMO,False
+TJX,TJX Companies,Consumer Discretionary,TJX,False
+TKO,TKO Group Holdings,Communication Services,TKO,False
+TSCO,Tractor Supply,Consumer Discretionary,TSCO,False
+TT,Trane Technologies,Industrials,TT,False
+TDG,TransDigm Group,Industrials,TDG,False
+TRV,Travelers Companies (The),Financials,TRV,False
+TRMB,Trimble Inc.,Information Technology,TRMB,False
+TFC,Truist Financial,Financials,TFC,False
+TWLO,Twilio,Information Technology,TWLO,False
+TYL,Tyler Technologies,Information Technology,TYL,False
+TSN,Tyson Foods,Consumer Staples,TSN,False
+USB,U.S. Bancorp,Financials,USB,False
+UBER,Uber,Industrials,UBER,False
+UDR,"UDR, Inc.",Real Estate,UDR,False
+ULTA,Ulta Beauty,Consumer Discretionary,ULTA,False
+UNP,Union Pacific Corporation,Industrials,UNP,False
+UAL,United Airlines Holdings,Industrials,UAL,False
+UPS,United Parcel Service,Industrials,UPS,False
+URI,United Rentals,Industrials,URI,False
+UNH,UnitedHealth Group,Health Care,UNH,False
+UHS,Universal Health Services,Health Care,UHS,False
+VLO,Valero Energy,Energy,VLO,False
+VEEV,Veeva Systems,Health Care,VEEV,False
+VTR,Ventas,Real Estate,VTR,False
+VLTO,Veralto,Industrials,VLTO,False
+VRSN,Verisign,Information Technology,VRSN,False
+VRSK,Verisk Analytics,Industrials,VRSK,False
+VZ,Verizon,Communication Services,VZ,False
+VRTX,Vertex Pharmaceuticals,Health Care,VRTX,False
+VRT,Vertiv,Industrials,VRT,False
+VTRS,Viatris,Health Care,VTRS,False
+VICI,Vici Properties,Real Estate,VICI,False
+V,Visa Inc.,Financials,V,False
+VST,Vistra Corp.,Utilities,VST,False
+VMRK,Vivmark Residential,Real Estate,VMRK,False
+VMC,Vulcan Materials Company,Materials,VMC,False
+VYLR,Vylor,Consumer Staples,VYLR,False
+WRB,W. R. Berkley Corporation,Financials,WRB,False
+GWW,W. W. Grainger,Industrials,GWW,False
+WAB,Wabtec,Industrials,WAB,False
+WMT,Walmart,Consumer Staples,WMT,False
+DIS,Walt Disney Company (The),Communication Services,DIS,False
+WM,Waste Management,Industrials,WM,False
+WAT,Waters Corporation,Health Care,WAT,False
+WEC,WEC Energy Group,Utilities,WEC,False
+WFC,Wells Fargo,Financials,WFC,False
+WELL,Welltower,Real Estate,WELL,False
+WST,West Pharmaceutical Services,Health Care,WST,False
+WDC,Western Digital,Information Technology,WDC,False
+WY,Weyerhaeuser,Real Estate,WY,False
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,WSM,False
+WMB,Williams Companies,Energy,WMB,False
+WTW,Willis Towers Watson,Financials,WTW,False
+WDAY,"Workday, Inc.",Information Technology,WDAY,False
+WYNN,Wynn Resorts,Consumer Discretionary,WYNN,False
+XEL,Xcel Energy,Utilities,XEL,False
+XYL,Xylem Inc.,Industrials,XYL,False
+YUM,Yum! Brands,Consumer Discretionary,YUM,False
+ZBRA,Zebra Technologies,Information Technology,ZBRA,False
+ZBH,Zimmer Biomet,Health Care,ZBH,False
+ZTS,Zoetis,Health Care,ZTS,False
