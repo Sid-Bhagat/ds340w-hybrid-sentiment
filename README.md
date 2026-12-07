@@ -231,8 +231,12 @@ python compare_to_committed.py             # when it prints "All steps done"
   (DECISIONS.md, Session 4b). `compare_to_committed.py` checks the pattern: whether each p-value is on the
   same side of 0.05, whether each t-stat (when significant), coefficient and Sharpe ratio has the same sign,
   and whether AUC, accuracy and log loss are within 0.01.
-- The quick-start export (`export_models.py`) and the hand check are not rerun. They are not part of the
-  results.
+- `compare_to_committed.py` covers every table behind the final presentation, grouped by slide. That
+  includes precision/recall/F1, the news-day and relevance-filter tests, the 5-day long-short portfolios,
+  drawdowns, the Li and Dong baselines, and the price-level baselines (how many networks beat "tomorrow =
+  today"). It also covers the hand check: the same 200 headlines and annotator labels, re-labelled by the
+  fresh FinBERT run (`src/hand_check_rescore.py`).
+- The quick-start export (`export_models.py`) is not rerun, because it is not part of the results.
 
 **Li (2025) replication:** the from-scratch replication of Li (2025) is a separate assignment, in its own repository: [Sid-Bhagat/li2025-pca-hmm-replication](https://github.com/Sid-Bhagat/li2025-pca-hmm-replication).
 
