@@ -123,7 +123,7 @@ read in chunks, so 15 GB of RAM is enough.
 ```bash
 uv venv --python 3.11 .venv
 source .venv/bin/activate
-uv pip install -r requirements.txt
+uv pip install -r requirements.txt --index-strategy unsafe-best-match
 python -c "import torch; print(torch.cuda.is_available())"   # should print True
 ```
 
@@ -214,7 +214,7 @@ the pre-2023 run → snapshot → the 2023 holdout run → the post-holdout base
 ```bash
 git clone https://github.com/Sid-Bhagat/ds340w-hybrid-sentiment ds340w-repro && cd ds340w-repro
 uv venv --python 3.11 .venv && source .venv/bin/activate
-uv pip install -r requirements.txt
+uv pip install -r requirements.txt --index-strategy unsafe-best-match
 export SEC_USER_AGENT="Your Name your@email.com"
 nohup ./reproduce_from_scratch.sh > logs_repro.txt 2>&1 &
 tail -f logs_repro.txt                     # Ctrl+C stops watching; the run continues
