@@ -5,6 +5,7 @@
 #   B. snapshot the pre-2023 data to data/processed/pre2023/ (read by the baselines)
 #   C. FINAL=1 run (2023 opened): same pipeline -> results/final_2023/ (+ pooled_2018_2023/), figures
 #   D. post-holdout baselines (FINAL=1) -> results/baselines/
+#   E. hand check re-labelled with the fresh FinBERT scores -> results/hand_check_key_fresh.csv
 # Then: python compare_to_committed.py   (fresh numbers next to the committed ones)
 #
 # Resumable: each finished step leaves logs/repro/<step>.done and is skipped on the next run.
@@ -107,6 +108,9 @@ run D05_bl_dong           env FINAL=1 python src/bl_dong.py
 run D06_bl_dong_rep       env FINAL=1 python src/bl_dong_rep.py
 run D07_bl_li             env FINAL=1 python src/bl_li.py
 run D08_bl_table          env FINAL=1 python src/bl_table.py
+
+# ---- E. hand check: the same 200 headlines and annotator labels, re-labelled by the fresh FinBERT run ---
+run E01_hand_check        env FINAL=1 python src/hand_check_rescore.py
 
 echo
 echo "All steps done. Compare with the committed results:  python compare_to_committed.py"
