@@ -88,7 +88,8 @@ def universe():
 
 
 def cik_map():
-    ct = json.loads((EDGAR / "company_tickers.json").read_text())
+    # SEC's ticker -> CIK list; downloaded once (cached like every other SEC file) if not already on disk
+    ct = get_json("https://www.sec.gov/files/company_tickers.json", EDGAR / "company_tickers.json")
     m = {v["ticker"].upper(): int(v["cik_str"]) for v in ct.values()}
     u = universe()
     u["cik"] = u["yf_ticker"].map(lambda t: OVERRIDE.get(t, m.get(t.upper(), m.get(t.upper().replace("-", ".")))))
