@@ -222,15 +222,34 @@ python compare_to_committed.py             # when it prints "All steps done"
 ```
 
 - It needs an NVIDIA GPU and about 35 GB of free disk, because the two FNSPID files are 5.7 GB and 23.2 GB.
-  The run takes several hours. Each step logs to `logs/repro/<step>.log` and prints how long it took.
-- It is resumable. A finished step is skipped on the next run, and an interrupted FinBERT run continues
-  from its checkpoint. Delete `logs/repro/` to start over.
+  On an RTX 4070 Laptop GPU the steps after the downloads took about 1.5 hours (the Dong baselines take
+  about 35 minutes of that). Add the time to download about 29 GB of FNSPID on a machine that has not
+  downloaded it before. Each step logs to `logs/repro/<step>.log`, and the main log prints how long each step took. The main
+  log only prints when a step finishes, so a long step can look paused; follow its own log instead.
+- Keep the machine awake and plugged in. On WSL, keep at least one WSL window open, because closing every
+  window can shut WSL down and stop the run even under `nohup`.
+- Every new terminal needs `source .venv/bin/activate` (run from the repo folder) before any `python`
+  command. Without it, `python` is not found.
+- It is resumable. If a step fails (for example a Yahoo or SEC rate limit), rerun the same `nohup` line: it
+  skips the finished steps and continues from the failed one. An interrupted FinBERT run continues from its
+  checkpoint. Delete `logs/repro/` to start over.
 - The universe is the S&P 500 list saved on 2026-11-07 (`frozen/universe.csv`), not today's list.
 - **Expect small differences.** Prices are re-downloaded from yfinance, which revises history, and cuDNN
   LSTM training is not bit-deterministic. On the earlier rerun this moved pooled AUC by at most 0.0043
   (DECISIONS.md, Session 4b). `compare_to_committed.py` checks the pattern: whether each p-value is on the
   same side of 0.05, whether each t-stat (when significant), coefficient and Sharpe ratio has the same sign,
   and whether AUC, accuracy and log loss are within 0.01.
+- **Stocks that leave Yahoo drop out.** A stock that is acquired or delisted after 2026-11-07 loses its price
+  history on Yahoo, so a fresh run has no prices for it. In the 2026-12-07 rerun, AES and Bio-Techne (TECH)
+  had both been taken private on 2026-12-02: the panel had 543 of 545 stocks and 3,588 fewer stock-days
+  (0.27%). Later reruns may lose more.
+- **What moved in the 2026-12-07 rerun.** Every conclusion held: sentiment does not help (2018-22 p = 0.22;
+  2023 p = 0.012, worse), the regime effect reverses in 2023, every AUC is within about 0.01 of 0.5, no
+  strategy beats SPY after costs, and no network beats "tomorrow = today". The logistic models (M0-M4,
+  placebo) matched to about 0.0002 AUC. The retrained LSTM, LightGBM and Dong networks moved more, and a few
+  of their tests crossed 0.05: in 2023 the LSTM now beats M3 (p = 0.004, because M3 is below chance that
+  year) and LightGBM is significantly worse than M3 (p = 0.026). Sentiment significantly hurt Dong's
+  Transformer in 2018-22 (p = 0.009) and CNN in 2023 (p = 0.019). The best net Sharpe tied SPY (0.516 vs 0.516).
 - `compare_to_committed.py` covers every table behind the final presentation, grouped by slide. That
   includes precision/recall/F1, the news-day and relevance-filter tests, the 5-day long-short portfolios,
   drawdowns, the Li and Dong baselines, and the price-level baselines (how many networks beat "tomorrow =
